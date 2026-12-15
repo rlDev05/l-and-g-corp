@@ -9,18 +9,18 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       {
-        url: '/logo/l-and-g-corp-logo.jpg',
+        url: '/logo/lng-transparent.png',
         type: 'image/jpeg',
         sizes: '32x32',
       },
       {
-        url: '/logo/l-and-g-corp-logo.jpg',
+        url: '/logo/lng-transparent.png',
         type: 'image/jpeg',
         sizes: '16x16',
       },
     ],
-    shortcut: '/logo/l-and-g-corp-logo.jpg',
-    apple: '/logo/l-and-g-corp-logo.jpg',
+    shortcut: '/logo/lng-transparent.png',
+    apple: '/logo/lng-transparent.png',
   },
   other: {
     'msapplication-TileColor': '#000000',
@@ -36,13 +36,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        <link rel="icon" href="/logo/l-and-g-corp-logo.jpg" type="image/jpeg" />
+        <link rel="icon" href="/logo/lng-transparent.png" type="image/jpeg" />
         <link
           rel="shortcut icon"
-          href="/logo/l-and-g-corp-logo.jpg"
+          href="/logo/lng-transparent.png"
           type="image/jpeg"
         />
-        <link rel="apple-touch-icon" href="/logo/l-and-g-corp-logo.jpg" />
+        <link rel="apple-touch-icon" href="/logo/lng-transparent.png" />
         <meta name="msapplication-TileColor" content="#000000" />
         <meta name="theme-color" content="#000000" />
         {/* Preload critical hero background images */}

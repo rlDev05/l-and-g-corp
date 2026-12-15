@@ -135,7 +135,7 @@ export default function Footer() {
                     </svg>
                   </div>
                   <a
-                    href="tel:+639189358977"
+                    href="tel:+639175425527"
                     className="text-gray-300 text-sm hover:text-[#D4A54A] hover:scale-98 transition-colors duration-300 cursor-pointer"
                   >
                     +63 917 542 5527

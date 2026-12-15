@@ -32,8 +32,8 @@ const SUBJECT_OPTIONS = [
 const CONTACT_INFO = {
   address:
     'Unit 401, PSC Building, 2410, Hen. Belarmino St. Bangkal, Makati City Philippines',
-  phones: ['+63 917 827 7260', '+63 918 935 8977'],
-  emails: ['rlorenzo@l-and-gcorp.com', 'arrangalvan@l-and-gcorp.com'],
+  phones: ['+63 917 827 7260', '+63 917 542 5527'],
+  emails: ['ccabalonga@l-and-gcorp.com', 'arrangalvan@l-and-gcorp.com'],
   businessHours: {
     weekdays: 'Monday - Friday: 8:00 AM - 6:00 PM',
     weekends: 'Saturday - Sunday: Closed',

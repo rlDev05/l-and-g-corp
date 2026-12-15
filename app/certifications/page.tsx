@@ -22,22 +22,16 @@ interface Certification {
 // Team Members
 const TEAM_MEMBERS = [
   {
-    name: 'Rayner C. Lorenzo',
-    position: 'President',
-    image: '/members/sir-rayner.png',
-    alt: 'Rayner C. Lorenzo - President',
-  },
-  {
     name: 'Arran Lester P. Galvan',
-    position: 'Vice President',
+    // position: 'Vice President',
     image: '/members/sir-arran.jpg',
-    alt: 'Arran Lester P. Galvan - Vice President',
+    alt: 'Arran Lester P. Galvan',
   },
   {
     name: 'Cornelius C. Cabalonga',
-    position: 'General Manager',
+    // position: 'General Manager',
     image: '/members/sir-cornelius.jpg',
-    alt: 'Cornelius C. Cabalonga - General Manager',
+    alt: 'Cornelius C. Cabalonga',
   },
 ];
 
@@ -277,9 +271,6 @@ const TeamMemberCard = ({ member }: { member: (typeof TEAM_MEMBERS)[0] }) => (
       <h4 className="text-base sm:text-lg font-bold text-card-foreground">
         {member.name}
       </h4>
-      <p className="text-primary font-semibold text-sm sm:text-base">
-        {member.position}
-      </p>
     </div>
   </div>
 );
@@ -296,14 +287,14 @@ const TeamSection = () => (
 
           <div className="w-20 h-1 bg-primary rounded-full mx-auto mt-4" />
 
-          <p className="text-muted-foreground max-w-2xl mx-auto mt-6 leading-relaxed">
+          <p className="text-muted-foreground text-justify max-w-2xl mx-auto mt-6 leading-relaxed">
             Meet the leaders guiding L&G Energy Corp. toward sustainable growth,
             operational excellence, and long-term success.
           </p>
         </div>
       </FadeInSection>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12 max-w-5xl mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 lg:gap-12 max-w-2xl mx-auto">
         {TEAM_MEMBERS.map((member, index) => (
           <FadeInSection
             key={member.name}

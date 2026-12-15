@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
 // Initialize Resend with API key validation
-const resend = new Resend(process.env.RESEND_API_KEY);
+// const resend = new Resend(process.env.RESEND_API_KEY);
 
 // Email template function for better maintainability
 function generateEmailTemplate(sanitizedData: {
@@ -202,13 +202,28 @@ export async function POST(request: NextRequest) {
     }
 
     // Validate environment variables
-    if (!process.env.RESEND_API_KEY) {
+    // if (!process.env.RESEND_API_KEY) {
+    //   console.error('RESEND_API_KEY is not configured');
+    //   return NextResponse.json(
+    //     { error: 'Email service is not configured' },
+    //     { status: 500 }
+    //   );
+    // }
+
+    // Validate environment variables
+    const apiKey = process.env.RESEND_API_KEY;
+
+    if (!apiKey) {
       console.error('RESEND_API_KEY is not configured');
+
       return NextResponse.json(
         { error: 'Email service is not configured' },
         { status: 500 }
       );
     }
+
+    // Initialize Resend after validating the API key
+    const resend = new Resend(apiKey);
 
     const body = await request.json();
     const { firstName, lastName, email, phone, company, subject, message } =
